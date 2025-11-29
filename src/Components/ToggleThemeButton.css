@@ -1,0 +1,19 @@
+.theme-btn {
+  padding: 10px 20px;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.theme-btn.light {
+  background-color: #333;
+  color: white;
+}
+
+.theme-btn.dark {
+  background-color: #f4f4f4;
+  color: #333;
+}

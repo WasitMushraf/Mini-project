@@ -1,0 +1,46 @@
+.app-container {
+  min-height: 100vh; /* Puri screen cover kare */
+  display: flex;
+  justify-content: center;
+  padding-top: 50px;
+  transition: background-color 0.3s;
+}
+
+/* Light Mode Colors */
+.light-mode {
+  background-color: #f0f2f5;
+  color: #333;
+}
+
+/* Dark Mode Colors */
+.dark-mode {
+  background-color: #222;
+  color: #f4f4f4;
+}
+
+/* Dashboard ki setting taake center mein dikhe */
+.dashboard {
+  width: 400px;
+}
+
+/* Input box ki styling */
+.add-hobby-box {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.add-hobby-box input {
+  flex: 1; /* Input jitni jagah le sake le le */
+  padding: 10px;
+  border-radius: 5px 0 0 5px;
+  border: 1px solid #ccc;
+}
+
+.add-hobby-box button {
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  cursor: pointer;
+  border-radius: 0 5px 5px 0;
+}
